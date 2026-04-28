@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaibhav Rajput | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <header class="topbar">
+    <div class="brand">VR</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="intro">Software Engineer | Java Full Stack</p>
+        <h1>Vaibhav Rajput</h1>
+        <p class="summary">Building enterprise software with clean architecture, API-driven systems, and user-first interfaces.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="mailto:vaibhavr1406@gmail.com">Email Me</a>
+          <a class="btn btn-outline" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+        <div class="quick">
+          <span>Pune, India</span>
+          <span>+91 7505539410</span>
+          <span>VIT Bhopal (CSE 2024)</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <canvas id="hero-3d" aria-label="3D design backdrop"></canvas>
+      </div>
+    </section>
+
+    <section id="about" class="panel">
+      <h2>About</h2>
+      <p>
+        I work on enterprise-scale applications at Volkswagen Group Digital Solutions India, contributing across SDLC phases including testing, defect analysis, release support, and system reliability improvements.
+        My core strengths are Java, REST APIs, and full-stack engineering with practical product thinking.
+      </p>
+      <div class="chips">
+        <span>Java</span><span>Python</span><span>JavaScript</span><span>SQL</span>
+        <span>React.js</span><span>MongoDB</span><span>Docker</span><span>Microservices</span>
+        <span>System Design</span><span>Secure Development</span>
+      </div>
+    </section>
+
+    <section id="experience" class="grid-2">
+      <article class="panel timeline">
+        <h2>Experience</h2>
+        <div class="item">
+          <p class="time">Oct 2024 - Present</p>
+          <h3>Software Engineer · Volkswagen Group Digital Solutions India</h3>
+          <ul>
+            <li>Contributing to enterprise systems for Scania with focus on reliability and release quality.</li>
+            <li>Worked across SDLC: requirement analysis, validation, defect tracking, and deployment support.</li>
+            <li>Reviewed Java applications and REST API data flows for functional correctness.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <p class="time">May 2024 - Sep 2024</p>
+          <h3>Software Engineer Intern · Jalan Technology Consulting</h3>
+          <ul>
+            <li>Built full-stack MERN modules for Sunlead with scalable backend APIs.</li>
+            <li>Implemented object-oriented features and optimized MongoDB/SQL operations.</li>
+            <li>Collaborated in Agile sprints to deliver production-ready functionality.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h2>Certifications & Highlights</h2>
+        <ul class="ticks">
+          <li>Innovation Award Winner at Volkswagen Group Digital Solutions India</li>
+          <li>TOSCA Certified Automation Specialist AS1 & AS2</li>
+          <li>Full Stack Web Development Bootcamp (Udemy)</li>
+          <li>SAP Functional Module Fundamentals</li>
+          <li>Event Coordinator, University Club</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="projects" class="panel">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>MuscleMatrix</h3>
+          <p>React fitness app with workout plans, progress tracking, and exercise discovery using Rapid API integration.</p>
+          <p class="stack">React · APIs · Frontend Architecture</p>
+        </article>
+        <article class="project-card">
+          <h3>Servicure</h3>
+          <p>Full-stack healthcare platform for appointments, ambulance services, and patient records with secure data handling.</p>
+          <p class="stack">MERN · Secure Flows · UX Design</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="panel contact">
+      <h2>Let's Build Something Strong</h2>
+      <p>Open to software engineering collaborations, backend-heavy full-stack roles, and product engineering projects.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="mailto:vaibhavr1406@gmail.com">vaibhavr1406@gmail.com</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

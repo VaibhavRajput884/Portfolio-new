@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-vaibhav",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "python -m http.server 4173",
+    "vercel:prod": "vercel --prod"
+  }
+}
