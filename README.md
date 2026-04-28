@@ -1,72 +1,46 @@
-# Vaibhav Portfolio (3D Edition)
+# Vaibhav Portfolio (React + 3D)
 
-Personal portfolio website with a custom 3D hero visual, animated background, and responsive sections for experience, projects, and contact.
+A premium React portfolio with a custom 3D hero scene, smooth motion, and recruiter-friendly content sections.
 
 ## Tech Stack
 
-- HTML5
-- CSS3
-- JavaScript (ES Modules)
-- Three.js (loaded from CDN)
+- React + Vite
+- Three.js via React Three Fiber + Drei
+- Framer Motion
+- CSS (custom design system)
 
-## Local Run
-
-Run from project root:
+## Local Development
 
 ```bash
-python -m http.server 4173
+npm install
+npm run dev
 ```
 
-Open:
+Then open the URL shown by Vite (usually `http://localhost:5173`).
 
-- `http://localhost:4173`
+## Build
 
-## Project Structure
+```bash
+npm run build
+npm run preview
+```
+
+## Structure
 
 ```text
 portfolio-vaibhav/
-├── index.html      # Page structure and content sections
-├── styles.css      # Theme, layout, responsive design, UI styling
-├── app.js          # 2D ambient background + 3D hero scene (Three.js)
-└── README.md       # Setup, deploy, and structure docs
+├── index.html
+├── package.json
+├── vite.config.js
+├── src/
+│   ├── main.jsx
+│   ├── App.jsx
+│   └── styles.css
+└── README.md
 ```
 
-## Push To GitHub
-
-1. Initialize git:
+## Deploy to Vercel
 
 ```bash
-git init
-git add .
-git commit -m "Initial portfolio with 3D UI"
+npx vercel --prod
 ```
-
-2. Create an empty repository on GitHub (for example `portfolio-vaibhav`), then connect and push:
-
-```bash
-git remote add origin https://github.com/<your-username>/portfolio-vaibhav.git
-git branch -M main
-git push -u origin main
-```
-
-## Deploy To Vercel
-
-1. Install Vercel CLI (optional local path):
-
-```bash
-npm i -g vercel
-```
-
-2. Deploy:
-
-```bash
-vercel
-```
-
-3. For production deployment:
-
-```bash
-vercel --prod
-```
-
-Vercel auto-detects this as a static site and hosts it directly.
